@@ -86,3 +86,17 @@ CI runs the suite on PHP 8.4 with SQLite and checks Pint.
 ## License
 
 MIT — see [LICENSE](LICENSE). Arabic README: [README.ar.md](README.ar.md).
+
+---
+
+## Live demo
+
+- **Storefront:** https://souq.freedev.app/shop
+- **Admin:** https://souq.freedev.app/admin — `admin@souq.test` / `password`
+- **Customer account:** `demo@souq.test` / `password`
+
+> Demonstration build only, not production-ready for customers. All data is fake and the payment gateway is `FakeGateway` — no real payments, no Paymob keys.
+
+## Contribution
+
+Designed and developed by Mahmoud, with AI tools used in parts of the writing and review stages, and outputs reviewed and verified.
